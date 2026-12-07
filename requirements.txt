@@ -1,0 +1,10 @@
+# Gecontroleerde versies in Python 3.12.16 (analyse en tests).
+pandas==2.2.3
+numpy==2.3.5
+scipy==1.17.0
+matplotlib==3.10.8
+seaborn==0.13.2
+scikit-learn==1.8.0
+joblib==1.5.3
+# Notebookomgeving (Jupyter).
+jupyter>=1.1,<2
